@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3883E1E7-56A8-4BE1-8AF0-89109AA3C7BD}|\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.vcxproj|solutionrelative:\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "boss.cpp",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-27T06:23:55.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "boss.h",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\boss.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-27T06:23:41.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "manager.cpp",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-27T06:16:31.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "manager.h",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\manager.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-27T06:16:20.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "employee.cpp",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T12:54:07.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "employee.h",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\employee.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T12:51:14.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "worker.h",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\worker.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T12:42:38.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "workerManager.cpp",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.cpp",
+              "ViewState": "AgIAAPIBAAAAAAAAAADwv/8BAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T11:51:28.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "workerManager.h",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\workerManager.h",
+              "ViewState": "AgIAAEQAAAAAAAAAAADwv08AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T11:49:06.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp",
+              "DocumentMoniker": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp",
+              "RelativeDocumentMoniker": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp",
+              "ToolTip": "E:\\c\u002B\u002B study\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp",
+              "RelativeToolTip": "\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF\\\u804C\u5DE5\u7BA1\u7406\u7CFB\u7EDF.cpp",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowE8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T11:35:16.856Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
